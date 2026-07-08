@@ -201,9 +201,18 @@
     nav.classList.toggle("scrolled", window.scrollY > 60);
   });
   const burger = document.getElementById("burger");
-  const links = document.querySelector(".nav__links");
-  burger.addEventListener("click", () => links.classList.toggle("open"));
-  links.addEventListener("click", (e) => { if (e.target.tagName === "A") links.classList.remove("open"); });
+  const links = document.getElementById("navLinks");
+  const navOverlay = document.getElementById("navOverlay");
+  const navClose = document.getElementById("navClose");
+  const openNav = () => { links.classList.add("open"); navOverlay.classList.add("open"); };
+  const closeNav = () => { links.classList.remove("open"); navOverlay.classList.remove("open"); };
+  burger.addEventListener("click", openNav);
+  navClose.addEventListener("click", closeNav);
+  navOverlay.addEventListener("click", closeNav);
+  links.addEventListener("click", (e) => { if (e.target.tagName === "A") closeNav(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { closeNav(); closeDrawer(); }
+  });
 
   /* ---------- Reveal on scroll ---------- */
   const io = new IntersectionObserver(

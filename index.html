@@ -19,21 +19,28 @@
       <span class="nav__brand-la">la</span><span class="nav__brand-name">Croisette</span>
       <span class="nav__brand-city">Abidjan</span>
     </a>
-    <nav class="nav__links">
+    <nav class="nav__links" id="navLinks">
+      <button class="nav__close" id="navClose" aria-label="Fermer le menu">✕</button>
       <a href="#apropos">Maison</a>
       <a href="#menu">Le Menu</a>
       <a href="#ambiance">Ambiance</a>
       <a href="#reservation">Réserver</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="nav__cart" id="cartToggle" aria-label="Voir la commande">
-      <span class="nav__cart-ico">☰</span>
-      <span class="nav__cart-label">Commande</span>
-      <span class="nav__cart-count" id="cartCount">0</span>
-    </button>
-    <button class="nav__burger" id="burger" aria-label="Menu">☰</button>
+    <button class="nav__burger" id="burger" aria-label="Ouvrir le menu">☰</button>
   </div>
 </header>
+<div class="nav__overlay" id="navOverlay"></div>
+
+<!-- ===== BOUTON PANIER FLOTTANT (bas droite) ===== -->
+<button class="fab-cart" id="cartToggle" aria-label="Voir votre commande">
+  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+    <path d="M3 6h18"/>
+    <path d="M16 10a4 4 0 0 1-8 0"/>
+  </svg>
+  <span class="fab-cart__count" id="cartCount">0</span>
+</button>
 
 <!-- ===== HERO ===== -->
 <section class="hero" id="hero">
