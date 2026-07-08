@@ -143,11 +143,13 @@
   document.getElementById("orderSend").addEventListener("click", () => {
     if (cart.size === 0) { toast("Votre panier est vide"); return; }
     const name = (document.getElementById("o-name").value || "").trim();
+    const phone = (document.getElementById("o-phone").value || "").trim();
     const type = document.getElementById("o-type").value;
     const notes = (document.getElementById("o-notes").value || "").trim();
 
     let msg = "🍽️ *NOUVELLE COMMANDE — LA CROISETTE*%0A%0A";
     if (name) msg += `👤 Client : ${enc(name)}%0A`;
+    if (phone) msg += `📞 Téléphone : ${enc(phone)}%0A`;
     msg += `📦 Service : ${enc(type)}%0A%0A`;
     msg += "*Détail de la commande :*%0A";
     cart.forEach((it) => {
