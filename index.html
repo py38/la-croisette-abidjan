@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>La Croisette — Abidjan · Restaurant Bistronomique</title>
+<meta name="description" content="La Croisette Abidjan — Cuisine Française Bistronomique au Plateau. Une table raffinée, une atmosphère chaleureuse. Réservation & commande en ligne." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="nav__brand">
+      <span class="nav__brand-la">la</span><span class="nav__brand-name">Croisette</span>
+      <span class="nav__brand-city">Abidjan</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#apropos">Maison</a>
+      <a href="#menu">Le Menu</a>
+      <a href="#ambiance">Ambiance</a>
+      <a href="#reservation">Réserver</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__cart" id="cartToggle" aria-label="Voir la commande">
+      <span class="nav__cart-ico">☰</span>
+      <span class="nav__cart-label">Commande</span>
+      <span class="nav__cart-count" id="cartCount">0</span>
+    </button>
+    <button class="nav__burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <img class="hero__bg" src="assets/img/salle-1.jpg" alt="Salle du restaurant La Croisette" />
+  <div class="hero__overlay"></div>
+  <div class="hero__content reveal">
+    <p class="hero__eyebrow">Plateau · Abidjan</p>
+    <h1 class="hero__logo"><span>la</span>Croisette</h1>
+    <p class="hero__tagline">À Abidjan, le vendredi a une adresse.</p>
+    <p class="hero__sub">Cuisine Française Bistronomique — une table raffinée, une atmosphère chaleureuse.</p>
+    <div class="hero__cta">
+      <a href="#reservation" class="btn btn--gold">Réserver une table</a>
+      <a href="#menu" class="btn btn--ghost">Découvrir le menu</a>
+    </div>
+  </div>
+  <a href="#apropos" class="hero__scroll" aria-label="Défiler">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== A PROPOS ===== -->
+<section class="apropos" id="apropos">
+  <div class="apropos__grid">
+    <div class="apropos__media reveal">
+      <img src="assets/img/salle-verriere.jpeg" alt="Salle du restaurant La Croisette sous la verrière" />
+      <div class="apropos__badge">Depuis toujours,<br>l'art de recevoir</div>
+    </div>
+    <div class="apropos__text reveal">
+      <p class="section__eyebrow">La Maison</p>
+      <h2 class="section__title">Être à La Croisette,<br>c'est comme être à la maison.</h2>
+      <p>Au cœur du Plateau, La Croisette réinvente chaque jour la grande cuisine française bistronomique. Produits nobles, gestes justes, service attentionné : ici, chaque assiette raconte une émotion et chaque soir se vit comme une célébration.</p>
+      <p>Sous les lustres et la verrière, entre nappes immaculées et lumières dorées, laissez-vous emporter. <em>Bienvenue chez vous.</em></p>
+      <div class="apropos__stats">
+        <div><strong>1993</strong><span>Une adresse d'exception</span></div>
+        <div><strong>Française</strong><span>Cuisine bistronomique</span></div>
+        <div><strong>Plateau</strong><span>Avenue Botreau Roussel</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURE VIDEO 1 ===== -->
+<section class="feature feature--dark" id="experience">
+  <div class="feature__inner">
+    <div class="feature__media reveal">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/img/table-dressee.jpg">
+        <source src="assets/video/hero.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="feature__text reveal">
+      <p class="section__eyebrow">L'Expérience</p>
+      <h2 class="section__title">Une table raffinée,<br>une atmosphère chaleureuse.</h2>
+      <p>Des lustres qui scintillent, un service tout en élégance et une cuisine française qui se déguste comme une fête. À La Croisette, chaque instant est pensé pour être vécu pleinement.</p>
+      <p>Que ce soit pour un déjeuner d'affaires, un dîner en amoureux ou une grande tablée entre amis, l'excellence reste la même. <em>Bienvenue chez vous.</em></p>
+      <a href="#reservation" class="btn btn--gold">Réserver une table</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+  <div class="menu__head reveal">
+    <p class="section__eyebrow">La Carte</p>
+    <h2 class="section__title">Un menu, mille tentations</h2>
+    <p class="menu__intro">Composez votre commande en ajoutant vos plats favoris. À l'envoi, votre sélection est transmise directement sur WhatsApp.</p>
+  </div>
+
+  <div class="menu__tabs" id="menuTabs">
+    <!-- injecté par JS -->
+  </div>
+
+  <div class="menu__panels" id="menuPanels">
+    <!-- injecté par JS -->
+  </div>
+
+  <p class="menu__foot">Les papilles en éveil ? Bon appétit petit gourmet ! — <em>La Croisette</em></p>
+</section>
+
+<!-- ===== FEATURE VIDEO 2 (by night) ===== -->
+<section class="feature feature--dark feature--reverse" id="ambiance">
+  <div class="feature__inner">
+    <div class="feature__media reveal">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/img/facade.jpeg">
+        <source src="assets/video/croisette-by-night.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="feature__text reveal">
+      <p class="section__eyebrow">By Night</p>
+      <h2 class="section__title">La Croisette by night</h2>
+      <p>Quand la nuit tombe, La Croisette s'anime. Ambiance DJ, lumières dorées et énergie fulgurante : chaque vendredi devient une célébration entre gastronomie et fête.</p>
+      <p>À Abidjan, le vendredi a une adresse — et tout commence ici.</p>
+      <a href="#reservation" class="btn btn--gold">Réserver votre soirée</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERIE ===== -->
+<section class="gallery" id="galerie">
+  <div class="gallery__head reveal">
+    <p class="section__eyebrow">La Galerie</p>
+    <h2 class="section__title">Un cadre d'exception</h2>
+  </div>
+  <div class="gallery__grid">
+    <figure class="reveal"><img src="assets/img/salle-verriere.jpeg" alt="Salle sous la verrière" /></figure>
+    <figure class="reveal"><img src="assets/img/table-dressee.jpg" alt="Table dressée" /></figure>
+    <figure class="reveal"><img src="assets/img/salle-2.jpg" alt="Détail de la salle" /></figure>
+    <figure class="reveal"><img src="assets/img/facade.jpeg" alt="Façade illuminée" /></figure>
+  </div>
+</section>
+
+<!-- ===== RESERVATION ===== -->
+<section class="reservation" id="reservation">
+  <div class="reservation__inner">
+    <div class="reservation__text reveal">
+      <p class="section__eyebrow">Réservation</p>
+      <h2 class="section__title">Réservez votre table</h2>
+      <p>Indiquez vos préférences, nous confirmons votre réservation sur WhatsApp en quelques instants.</p>
+      <ul class="reservation__hours">
+        <li><span>Lundi – Vendredi</span><strong>11h30 – 15h00 · 18h30 – 23h00</strong></li>
+        <li><span>Samedi</span><strong>19h00 – 23h00</strong></li>
+      </ul>
+    </div>
+    <form class="reservation__form reveal" id="bookingForm">
+      <div class="field">
+        <label for="b-name">Nom complet</label>
+        <input type="text" id="b-name" name="name" placeholder="Votre nom" required />
+      </div>
+      <div class="field field--row">
+        <div>
+          <label for="b-date">Date</label>
+          <input type="date" id="b-date" name="date" required />
+        </div>
+        <div>
+          <label for="b-time">Heure</label>
+          <input type="time" id="b-time" name="time" required />
+        </div>
+      </div>
+      <div class="field">
+        <label for="b-guests">Nombre de personnes</label>
+        <select id="b-guests" name="guests" required>
+          <option value="1">1 personne</option>
+          <option value="2" selected>2 personnes</option>
+          <option value="3">3 personnes</option>
+          <option value="4">4 personnes</option>
+          <option value="5">5 personnes</option>
+          <option value="6">6 personnes</option>
+          <option value="7">7 personnes</option>
+          <option value="8">8 personnes</option>
+          <option value="9+">9 personnes et plus</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="b-notes">Demande particulière (optionnel)</label>
+        <textarea id="b-notes" name="notes" rows="2" placeholder="Occasion, allergies, table côté verrière…"></textarea>
+      </div>
+      <button type="submit" class="btn btn--gold btn--full">Réserver via WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== CONTACT / FOOTER ===== -->
+<footer class="contact" id="contact">
+  <div class="contact__grid">
+    <div class="contact__brand">
+      <h3 class="contact__logo"><span>la</span>Croisette</h3>
+      <p>Restaurant Bistronomique · Cuisine Française</p>
+      <p class="contact__tag">Être à La Croisette, c'est comme être à la maison.</p>
+    </div>
+    <div class="contact__col">
+      <h4>Nous trouver</h4>
+      <p>Plateau, Avenue Botreau Roussel<br>Abidjan · Côte d'Ivoire</p>
+      <a class="contact__link" href="https://maps.google.com/?q=La+Croisette+Plateau+Abidjan+Botreau+Roussel" target="_blank" rel="noopener">Voir sur la carte →</a>
+    </div>
+    <div class="contact__col">
+      <h4>Horaires</h4>
+      <p>Lun – Ven : 11h30–15h00 · 18h30–23h00<br>Samedi : 19h00–23h00<br>Dimanche : fermé</p>
+    </div>
+    <div class="contact__col">
+      <h4>Contact</h4>
+      <p>
+        <a class="contact__link" href="tel:+2252720212786">+225 27 20 21 27 86</a><br>
+        <a class="contact__link" href="tel:+2250708842395">+225 07 08 84 23 95</a><br>
+        <a class="contact__link" href="mailto:Booking@lacroisetteabidjan.com">Booking@lacroisetteabidjan.com</a>
+      </p>
+    </div>
+  </div>
+  <div class="contact__bar">
+    <span>© <span id="year"></span> La Croisette Abidjan — Tous droits réservés.</span>
+    <span>Bonne dégustation à vous !</span>
+  </div>
+</footer>
+
+<!-- ===== PANIER / COMMANDE (drawer) ===== -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer__panel" role="dialog" aria-label="Votre commande">
+    <div class="drawer__head">
+      <h3>Votre commande</h3>
+      <button class="drawer__close" id="drawerClose" aria-label="Fermer">✕</button>
+    </div>
+    <div class="drawer__items" id="drawerItems"></div>
+    <div class="drawer__empty" id="drawerEmpty">
+      <p>Votre panier est vide.</p>
+      <span>Ajoutez des plats depuis le menu.</span>
+    </div>
+    <div class="drawer__foot" id="drawerFoot">
+      <div class="drawer__total">
+        <span>Total</span>
+        <strong id="drawerTotal">0 F</strong>
+      </div>
+      <div class="field">
+        <label for="o-name">Votre nom</label>
+        <input type="text" id="o-name" placeholder="Nom pour la commande" />
+      </div>
+      <div class="field">
+        <label for="o-type">Type</label>
+        <select id="o-type">
+          <option value="Sur place">Sur place</option>
+          <option value="À emporter">À emporter</option>
+          <option value="Livraison">Livraison</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="o-notes">Note (optionnel)</label>
+        <textarea id="o-notes" rows="2" placeholder="Cuisson, précisions…"></textarea>
+      </div>
+      <button class="btn btn--gold btn--full" id="orderSend">Envoyer la commande sur WhatsApp</button>
+      <p class="drawer__note">Le prix affiché est indicatif. La confirmation finale se fait avec l'équipe.</p>
+    </div>
+  </aside>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="menu-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
